@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anurag Yadav-Portfolio</title>
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Our CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">Anurag Yadav</a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+ 
+  <section class="hero">
+    <div class="container hero-inner">
+      <img src="student1.jpeg" alt="Photo of Anurag Yadav" class="hero-photo">
+      <h1>Hi, I'm Anurag Yadav</h1>
+      <p class="hero-subtitle">A Computer Science student learning to build for the web.</p>
+      <a href="#contact" class="btn">Get In Touch</a>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="container">
+      <h2>About Me</h2>
+      <p>
+        I'm a Second-year B.Sc Computer Science student passionate about web development. Over the last
+        few days I've been learning HTML, CSS and JavaScript, and I love turning
+        ideas into simple, working websites. When I'm not coding, you'll find me
+        reading, playing cricket, or exploring new trekking spots.
+      </p>
+
+      <h3>Skills</h3>
+      <ul class="skills-list">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Git &amp; GitHub</li>
+        <li>Responsive Design</li>
+      </ul>
+    </div>
+  </section>
+
+ 
+  <section id="projects" class="projects">
+    <div class="container">
+      <h2>Projects</h2>
+      <div class="project-grid">
+
+        <div class="project-card">
+          <img src="https://placehold.co/400x220" alt="Screenshot of Project One">
+          <h3>Project One</h3>
+          <p>A short description of what this project does and what you learned building it.</p>
+          <a href="#" class="project-link">View Project →</a>
+        </div>
+
+        <div class="project-card">
+          <img src="https://placehold.co/400x220" alt="Screenshot of Project Two">
+          <h3>Project Two</h3>
+          <p>A short description of what this project does and what you learned building it.</p>
+          <a href="#" class="project-link">View Project →</a>
+        </div>
+
+        <div class="project-card">
+          <img src="https://placehold.co/400x220" alt="Screenshot of Project Three">
+          <h3>Project Three</h3>
+          <p>A short description of what this project does and what you learned building it.</p>
+          <a href="#" class="project-link">View Project →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT SECTION ============ -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2>Contact Me</h2>
+      <p>Have a question or just want to say hi? Fill out the form below.</p>
+
+      <form class="contact-form">
+        <label for="name">Name</label>
+        <input type="text" id="name" placeholder="Your name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="you@example.com" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" rows="5" placeholder="Your message..." required></textarea>
+
+        <button type="submit" class="btn">Send Message</button>
+        <p class="form-status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER SECTION ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Anurag Yadav. All rights reserved.</p>
+      <div class="social-links">
+        <a href="#">GitHub</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">Twitter</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
